@@ -2,7 +2,7 @@
 
 # Requirements
 * App must be running on an Android-like cell phone;
-*Cell phone must be connected to the same local network as the Embedded System is or be reachable from other networks;
+* Cell phone must be connected to the same local network as the Embedded System is or be reachable from other networks;
 * APP must reach Embedded System through socket;
 * APP must reach Server through socket;
 * APP must have client socket enabled to communicate with Embedded System and Server:
