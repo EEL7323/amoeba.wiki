@@ -10,7 +10,7 @@ You can find complete information about each module in the links below:
 
 We've also made an graphical reference guide to what functionality each system should have, and worked based on it:
 
-![](https://github.com/spookycheetos/EEL7323-Refectory-Access-Control/blob/master/docs/wiki/images/WBS.png)
+![](https://github.com/EEL7323/amoeba/tree/master/docs/wiki/images/WBS.png)
 
 
 # Development Schedule
