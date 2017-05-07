@@ -1,6 +1,6 @@
 # Requirements
 
-* Server must be reachable from the local network where the cell phones with APPs and the Embedded System are running;
+* Server must be reachable from the local network where the smartphone with the APP and the Embedded System are running;
 * Server must be reachable by APP through socket;
 * Server must be reachable by Embedded System through socket;
 * Server must have server socket enabled (listen mode) to communicate with APP:
@@ -17,5 +17,5 @@
   * Access ID;
   * Data and time of access;
   * Purchase value.
-* Server must contain a web login (ID and password) screen to show user current information and user purchase reports;
+* Server must contain a web login (ID and password) screen to show user current information and , user consumption and purchase reports.
 * Server must run a program to manually register new users and to update user information (admin program for UFSC administration).
