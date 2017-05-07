@@ -4,9 +4,9 @@ Welcome to the UFSC's Refectory Access Control System (URACS). The goal of this 
 To better organize and facilitate development we've broken the project into three (kinda obvious) pieces: the app, the embedded system and the server.
 
 You can find complete information about each module in the links below:
-- [Smartphone App](https://github.com/spookycheetos/EEL7323-Refectory-Access-Control/wiki/Smartphone-App)
-- [Embedded System](https://github.com/spookycheetos/EEL7323-Refectory-Access-Control/wiki/Embedded-System)
-- [Server](https://github.com/spookycheetos/EEL7323-Refectory-Access-Control/wiki/Server)
+- [Smartphone App](https://github.com/EEL7323/amoeba/wiki/Smartphone-App)
+- [Embedded System](https://github.com/EEL7323/amoeba/wiki/Embedded-System)
+- [Server](https://github.com/EEL7323/amoeba/wiki/Server)
 
 We've also made an graphical reference guide to what functionality each system should have, and worked based on it:
 
