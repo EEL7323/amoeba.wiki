@@ -5,8 +5,8 @@ To better organize and facilitate development we've broken the project into thre
 
 You can find complete information about each module in the links below:
 - [Smartphone App](https://github.com/spookycheetos/EEL7323-Refectory-Access-Control/wiki/Smartphone-App)
-- [Embedded System](https://github.com/spookycheetos/EEL7323-Refectory-Access-Control/wiki/Smartphone-App)
-- [Server](https://github.com/spookycheetos/EEL7323-Refectory-Access-Control/wiki/Smartphone-App)
+- [Embedded System](https://github.com/spookycheetos/EEL7323-Refectory-Access-Control/wiki/Embedded-System)
+- [Server](https://github.com/spookycheetos/EEL7323-Refectory-Access-Control/wiki/Server)
 
 We've also made an graphical reference guide to what functionality each system should have, and worked based on it:
 
