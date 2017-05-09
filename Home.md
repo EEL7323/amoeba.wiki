@@ -12,6 +12,8 @@ We've also made an graphical reference guide to what functionality each system s
 
 ![](https://github.com/EEL7323/amoeba/blob/master/docs/wiki/images/WBS.png)
 
+# System use case diagram
+![](https://github.com/EEL7323/amoeba/blob/master/docs/wiki/images/UseCaseDiagram.png)
 
 # Development Schedule
 ![](https://github.com/EEL7323/amoeba/blob/master/docs/wiki/images/Detailed-schedule.png)
