@@ -1,3 +1,7 @@
+The server stores all registered students, provides API endpoints to the hardware, and shows a webpage acessible to the students and to the staff for recharging credits and viewing the usage log. 
+
+# Database structure
+
 # Requirements
 
 * Server must be reachable from the local network where the smartphone with the APP and the Embedded System are running;
