@@ -3,6 +3,9 @@ The server stores all registered students, provides API endpoints to the hardwar
 # Use case diagram
 ![](https://github.com/EEL7323/amoeba/blob/master/docs/wiki/images/server/Use-case-diagram.png)
 
+# Server Work Breakdown Structure
+![](https://github.com/EEL7323/amoeba/blob/master/docs/wiki/images/server/wbs.jpg)
+
 
 # Database structure
 ![](https://github.com/EEL7323/amoeba/blob/master/docs/wiki/images/server/database.png)
