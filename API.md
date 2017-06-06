@@ -12,10 +12,15 @@ Descrição dos links da API de uso do sistema
 | --- | --- | --- | --- |
 | /api/token | Retorna o token necessário para utilizar todas as outras funções da API | POST com dados do usuário (nome e senha) | matricula,senha,expira (Obs.1) |
 | /api/saveLocalData | Retorna matriz com matrícula, senha e link para imagem do perfil | GET | - |
-| /api/userImage/$id | Retorna imagem do usuário | GET | Trocar $id pela matrícula do usuário |
+| /api/userImage/$id | Retorna imagem do usuário | GET | Trocar {id} pela matrícula do usuário |
 
 # Informações do restaurante
 | Caminho | Descrição | Como usar |
 | --- | --- | --- |
 | /api/getCardapioDia | Retorna o cardápio do dia | GET |
 | /api/numeroUsuariosNoRestaurante | Retorna o número de usuários no restaurante | GET |
+
+# Acesso do hardware
+| Caminho | Descrição | Como usar | Dados |
+| --- | --- | --- | --- |
+| /api/setNumeroUsuariosRestaurante/{num} | Atualiza o número de usuários no restaurante | GET | Trocar {num} pelo número de usuários
