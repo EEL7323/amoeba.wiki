@@ -7,10 +7,14 @@ Descrição dos links da API de uso do sistema
 | /usuario | Mostra página de usuário |
 | /funcionario | Mostra página de funcionário |
 
-# Rotinas da API
+# Funções necessárias ao login
 | Caminho | Descrição | Como usar | Dados |
 | --- | --- | --- | --- |
 | /api/token | Retorna o token necessário para utilizar todas as outras funções da API | POST com dados do usuário (nome e senha) | matricula,senha,expira (Obs.1) |
 | /api/saveLocalData | Retorna matriz com matrícula, senha e link para imagem do perfil | GET | - |
 | /api/userImage/$id | Retorna imagem do usuário | GET | - |
-| Funções de informação do usuário |
+
+# Informações do usuário
+| Caminho | Descrição | Como usar |
+| --- | --- | --- |
+| /api/token | Retorna o token necessário para utilizar todas as outras funções da API | POST com dados do usuário (nome e senha) | matricula,senha,expira (Obs.1) |
