@@ -2,7 +2,7 @@ Descrição dos links da API de uso do sistema
 
 # Páginas de acesso por navegador
 | Caminho | Descrição |
-| --- | --- | --- | 
+| --- | --- | 
 | / | Raíz do website (mostra tela de login de usuário) |
 | /usuario | Mostra página de usuário |
 | /funcionario | Mostra página de funcionário |
