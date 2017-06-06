@@ -1,8 +1,13 @@
 Descrição dos links da API de uso do sistema
 
-
-| Caminho | Descrição | Como usar |
+# Páginas de acesso por navegador
+| Caminho | Descrição |
 | --- | --- | --- | 
-| / | Raíz do website (mostra tela de login de usuário) | |
-| /usuario | Mostra página de usuário | |
-| /funcionario | Mostra página de funcionário | |
+| / | Raíz do website (mostra tela de login de usuário) |
+| /usuario | Mostra página de usuário |
+| /funcionario | Mostra página de funcionário |
+
+# Rotinas da API
+| Caminho | Descrição | Como usar | Dados |
+| --- | --- | --- | --- |
+| /api/token | Retorna o token necessário para utilizar todas as outras funções da API | Enviar POST com dados do usuário (nome e senha) | 'matricula';'senha' |
