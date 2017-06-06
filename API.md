@@ -10,4 +10,5 @@ Descrição dos links da API de uso do sistema
 # Rotinas da API
 | Caminho | Descrição | Como usar | Dados |
 | --- | --- | --- | --- |
-| /api/token | Retorna o token necessário para utilizar todas as outras funções da API | Enviar POST com dados do usuário (nome e senha) | 'matricula';'senha' |
+| /api/token | Retorna o token necessário para utilizar todas as outras funções da API | Enviar POST com dados do usuário (nome e senha) | matricula,senha,expira (Obs.1) |
+| /api/saveLocalData | Retorna matriz com matrícula, senha e link para imagem do perfil | Enviar GET | - |
