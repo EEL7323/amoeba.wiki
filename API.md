@@ -18,3 +18,4 @@ Descrição dos links da API de uso do sistema
 | Caminho | Descrição | Como usar |
 | --- | --- | --- |
 | /api/getCardapioDia | Retorna o cardápio do dia | GET |
+| /api/numeroUsuariosNoRestaurante | Retorna o número de usuários no restaurante | GET |
