@@ -25,3 +25,4 @@ Descrição dos links da API de uso do sistema
 | --- | --- | --- | --- |
 | /api/setNumeroUsuariosRestaurante/{num} | Atualiza o número de usuários no restaurante | GET | Trocar {num} pelo número de usuários
 | /api/getCreditosCarteirinha/{num} | Verifica se a carteirinha já está cadastrada e se tem alguma recarga pendente | GET | Trocar {num} pelo código da cairteirinha |
+| /api/confirmaRecarga/{num} | Confirma para o sistema que a carteirinha já foi recarregada | GET | Trocar {num} pelo código da cairteirinha |
