@@ -4,6 +4,9 @@ The embedded system uses Raspberry Pi to communicate to the server, read and use
 IMAGE HERE
 
 # Class conexaoServidor
+| Nome | Descrição | Entrada | Retorno |
+| --- | --- | --- | --- |
+| verificaCarteirinha | Verifica se existe alguma ação pendente para a carteirinha | string carteirinha | int: 0 se não tiver crédito pendente, senão retorna o número de passes à serem recarregados |
 
 
 # Requirements
