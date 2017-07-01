@@ -20,10 +20,12 @@ Descrição dos links da API de uso do sistema
 | /api/getCardapioDia | Retorna o cardápio do dia | GET |
 | /api/numeroUsuariosNoRestaurante | Retorna o número de usuários no restaurante | GET |
 
-# Acesso pelo smartphone
+# Funções de compra de passes e histórico
 | Caminho | Descrição | Como usar | Dados |
 | --- | --- | --- | --- |
 | /api/addPassesUsuarioSmartphone/{passes} | Adiciona uma determinada quantidade de passes em um smartphone | GET | Trocar {passes} pelo número de passes desejados |
+| /api/addPassesUsuario/{passes} | Adiciona uma determinada quantidade de passes em uma carteirinha | GET | Trocar {passes} pelo número de passes desejados | 
+| /api/getHistoricoUsuarioSmartphone | Retorna o histórico de compras do usuário | GET | - | 
 
 # Acesso do hardware
 | Caminho | Descrição | Como usar | Dados |
