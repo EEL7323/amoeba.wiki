@@ -20,9 +20,14 @@ Descrição dos links da API de uso do sistema
 | /api/getCardapioDia | Retorna o cardápio do dia | GET |
 | /api/numeroUsuariosNoRestaurante | Retorna o número de usuários no restaurante | GET |
 
+# Acesso pelo smartphone
+| Caminho | Descrição | Como usar | Dados |
+| --- | --- | --- |
+| /api/addPassesUsuarioSmartphone/{passes} | Adiciona uma determinada quantidade de passes em um smartphone | GET | Trocar {passes} pelo número de passes desejados |
+
 # Acesso do hardware
 | Caminho | Descrição | Como usar | Dados |
 | --- | --- | --- | --- |
-| /api/setNumeroUsuariosRestaurante/{num} | Atualiza o número de usuários no restaurante | GET | Trocar {num} pelo número de usuários
+| /api/setNumeroUsuariosRestaurante/{num} | Atualiza o número de usuários no restaurante | GET | Trocar {num} pelo número de usuários |
 | /api/getCreditosCarteirinha/{num} | Verifica se a carteirinha já está cadastrada e se tem alguma recarga pendente | GET | Trocar {num} pelo código da cairteirinha |
 | /api/confirmaRecarga/{num} | Confirma para o sistema que a carteirinha já foi recarregada | GET | Trocar {num} pelo código da cairteirinha |
