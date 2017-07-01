@@ -1,3 +1,11 @@
+The embedded system uses Raspberry Pi to communicate to the server, read and use credits from the user, and recharge user cards.
+
+# Class Diagram
+IMAGE HERE
+
+# conexaoServidor.cpp
+
+
 # Requirements
 * Embedded System must be connected to the same local network as the smartphone is or be reachable from other networks;
 * Embedded System must be reachable by APP through socket;
