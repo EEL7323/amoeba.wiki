@@ -9,7 +9,7 @@ Descrição dos links da API de uso do sistema
 
 # Funções necessárias ao login
 | Caminho | Descrição | Como usar | Dados |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- |
 | /api/token | Retorna o token necessário para utilizar todas as outras funções da API | POST com dados do usuário (nome e senha) | matricula,senha,expira |
 | /api/saveLocalData | Retorna matriz com matrícula, senha e link para imagem do perfil | GET | - |
 | /api/userImage/$id | Retorna imagem do usuário | GET | Trocar {id} pela matrícula do usuário |
@@ -22,7 +22,7 @@ Descrição dos links da API de uso do sistema
 
 # Acesso pelo smartphone
 | Caminho | Descrição | Como usar | Dados |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | /api/addPassesUsuarioSmartphone/{passes} | Adiciona uma determinada quantidade de passes em um smartphone | GET | Trocar {passes} pelo número de passes desejados |
 
 # Acesso do hardware
