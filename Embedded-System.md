@@ -6,7 +6,7 @@ IMAGE HERE
 # Class conexaoServidor
 | Nome | Descrição | Entrada | Retorno |
 | --- | --- | --- | --- |
-| verificaCarteirinha | Verifica se existe alguma ação pendente para a carteirinha | string carteirinha | int: 0 se não tiver crédito pendente, senão retorna o número de passes à serem recarregados |
+| verificaCarteirinha | Verifica se existe alguma ação pendente para a carteirinha | string carteirinha | int: 0 se não tiver crédito pendente, senão retorna o número de passes a serem recarregados |
 
 
 # Requirements
