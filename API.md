@@ -9,7 +9,7 @@ Descrição dos links da API de uso do sistema
 
 # Funções necessárias ao login
 | Caminho | Descrição | Como usar | Dados |
-| --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | /api/token | Retorna o token necessário para utilizar todas as outras funções da API | POST com dados do usuário (nome e senha) | matricula,senha,expira |
 | /api/saveLocalData | Retorna matriz com matrícula, senha e link para imagem do perfil | GET | - |
 | /api/userImage/$id | Retorna imagem do usuário | GET | Trocar {id} pela matrícula do usuário |
