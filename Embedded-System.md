@@ -3,7 +3,7 @@ The embedded system uses Raspberry Pi to communicate to the server, read and use
 # Class Diagram
 IMAGE HERE
 
-# conexaoServidor.cpp
+# Class conexaoServidor
 
 
 # Requirements
