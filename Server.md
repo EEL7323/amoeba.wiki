@@ -1,6 +1,6 @@
 The server stores all registered students, provides API endpoints to the hardware, and shows a webpage acessible to the students and to the staff for recharging credits and viewing the usage log. 
 
-All the available functions in the API are documented in the page: [https://github.com/EEL7323/amoeba/wiki/API](https://github.com/EEL7323/amoeba/wiki/API)
+All the available functions in the API are documented in the page: [https://github.com/EEL7323/amoeba/wiki/API](Server API)
 
 # Use case diagram
 ![](https://github.com/EEL7323/amoeba/blob/master/docs/wiki/images/server/Use-case-diagram.png)
